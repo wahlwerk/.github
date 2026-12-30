@@ -46,6 +46,7 @@ held to the same five before any law counts as built.
 | --- | --- |
 | [wahlwerk](https://github.com/wahlwerk/wahlwerk) | The package, with a page per concept and per law. |
 | [wahlwerk-data](https://github.com/wahlwerk/wahlwerk-data) | Published results as bundles, each with source, licence and checksum. |
+| [wahlwerk-execute](https://github.com/wahlwerk/wahlwerk-execute) | Analyses made with the engine, and their figures. |
 | [wahlwerk-site](https://github.com/wahlwerk/wahlwerk-site) | The website: concepts explained with elections. |
 
 Not in scope: forecasts, models of voter behaviour, predicting court rulings.
